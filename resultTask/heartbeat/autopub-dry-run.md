@@ -1,4 +1,4 @@
-[autopub] inicio 2026-12-27T15:50:59.194Z (DRY-RUN: no escribe cola)
+[autopub] inicio 2026-12-28T19:39:07.766Z (DRY-RUN: no escribe cola)
 [autopub] config: max=2 idioma=es tts=false publishDue=false canales=youtube_shorts,tiktok,instagram,blog,telegram,discord,slack,facebook
 [autopub] plan F1: descubrir temas (red keyless, sin guardar)
 [autopub] plan F2-F4: generar contenido y encolar en modo DRY (sin escribir cola ni disco)
@@ -11,8 +11,8 @@ Invalid `db.topicBrief.findMany()` invocation in
   73   const take = Math.min(Math.max(opts.take ?? 20, 1), 100);
 → 74   const items = await db.topicBrief.findMany(
 The table `main.TopicBrief` does not exist in the current database.
-[autopub] reporte: /home/runner/work/UltraIa/UltraIa/.ultraia/autopub/ciclo-2026-12-27T15-51-00-433Z.md
-# AutoPub ciclo 2026-12-27T15:51:00.433Z
+[autopub] reporte: /home/runner/work/UltraIa/UltraIa/.ultraia/autopub/ciclo-2026-12-28T19-39-09-073Z.md
+# AutoPub ciclo 2026-12-28T19:39:09.073Z
 
 - Estado: CON ERRORES · briefs nuevos 0 (dup 0, descubiertos 12)
 - Procesados: 0 · APPROVED auto: 0 · DRAFT humano: 0
